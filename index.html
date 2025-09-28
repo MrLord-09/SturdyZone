@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Library Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Sturdy<span> Zone</span></a>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Books</a>
+                <a href="#">Authors</a>
+                <a href="#">Subjects</a>
+                <a href="#">About</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to Sturdy Zone</h1>
+            <p>Discover millions of books, authors, and subjects.</p>
+            <form id="searchForm">
+                <input type="text" id="searchInput" placeholder="Search by title, author, or subject..." aria-label="Search books">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </section>
+    <main class="container">
+        <h2>Featured Books</h2>
+        <div id="booksGrid" class="books-grid">
+            <!-- Book cards will be injected here by JavaScript -->
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sturdy Zone</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
